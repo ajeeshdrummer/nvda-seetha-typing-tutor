@@ -1,0 +1,125 @@
+Seetha Typing Tutor 0.7.0 - how to install and test it
+
+WHAT YOU NEED
+- NVDA 2026.1 or newer. This build was made against NVDA 2026.3.
+- You already have an older build installed. This file installs over it: same
+  add-on id, newer version. You do not have to remove the old one first.
+
+HOW TO INSTALL
+1. Find the file seethaTypingTutor-0.7.0.nvda-addon in your Downloads folder.
+2. Press Enter on it. NVDA asks if you want to install the add-on.
+3. Choose Yes. NVDA restarts by itself.
+4. If pressing Enter does not work, use the NVDA menu, Tools, Add-on Store,
+   then the Install from file button, and choose the same file.
+
+HOW TO OPEN IT
+- Press NVDA+Shift+T, or
+- NVDA menu, Tools, Seetha Typing Tutor.
+
+WHAT IS NEW IN 0.7
+1. Eleven more categories, so there are twenty-six now and thirteen hundred
+   exercises in all, fifty in every category:
+   Short words, Letter drills, Word endings, Everyday words, Work words,
+   Long sentences, Long paragraphs, Punctuation runs, Capital runs, Dialogue
+   and Long story.
+2. A "Say letters" tick box next to the two lists. When it is ticked, a word,
+   name or line is said and then spelled out letter by letter, slowly and
+   evenly, for anyone who does not know the spelling of a word. Single-letter
+   drills, numbers, symbols and long paragraphs are never spelled out. The
+   tick is remembered for next time. It starts unticked.
+3. Nothing else has changed.
+
+WHAT WAS NEW IN 0.6
+1. The voice no longer depends on a Windows voice being installed. It tries, in
+   this order:
+   - a Windows voice, preferring a clear female English one;
+   - the eSpeak NG voice that comes inside NVDA, which is on every NVDA
+     install, so the practice always speaks with nothing to download;
+   - NVDA's own voice, and it tells you when it has to use that.
+2. Nothing else has changed from 0.5.
+
+WHAT WAS NEW IN 0.5
+1. The empty typing box is gone from the way. Before you press Start it is not
+   on the screen at all, so tabbing from the Category list and the Select
+   exercise list goes straight to the buttons. Press Start and the box comes
+   up and takes the cursor by itself, exactly as before. It is still the only
+   box you type into.
+2. Nothing else has changed. The voice is the same as in 0.4 for now; you will
+   hear samples of the other voices on your computer and can choose one.
+
+WHAT WAS NEW IN 0.4
+1. When you press Start, before the practice begins, the separate voice says,
+   in this order: the category, the exercise, one or two sentences about what
+   that exercise is, and where to put your fingers on the keyboard for it.
+   Then it says get ready and the first prompt.
+2. The finger guidance is written for each kind of exercise. On the home row
+   it says where the fingers rest. On the top row it says to reach up and come
+   back. On the numbers it says which finger reaches which digit. On the
+   left-hand drills it says the left hand only, and on the right-hand drills
+   the right hand only, with the other hand resting on its home keys.
+3. When you close the window, a short closing chime plays and the separate
+   voice says "Thank you for using Seetha Typing Tutor. Developed by Ajeesh."
+   That happens on the Close button, on Yes in the Escape question, and on the
+   title bar close button. It does not happen when NVDA itself shuts down.
+4. Nothing else has changed from 0.3.
+
+WHAT WAS NEW IN 0.3
+1. A short chime plays when the window opens, about one and a half seconds.
+   The sound file is inside the add-on. Nothing is downloaded.
+2. At the same time the separate voice says: "Welcome to Seetha Typing Tutor.
+   Developed by Ajeesh."
+3. The whole window is black now, with light text.
+4. Less text on the screen. The big title line and the hint sentence at the
+   top are gone. The typing box is still there and still takes your typing.
+5. At the end of every exercise the voice says "Congratulations! Your score
+   is N out of 100." first, then the level name, words and letters typed,
+   correct and wrong keystrokes, accuracy and speed. The mark out of 100
+   comes from the real keystrokes of that exercise: every correct key earns,
+   every wrong key costs, and the full exercise is 100.
+6. Seven new categories, so there are fifteen now, each with fifty exercises:
+   Numbers, Symbols, Names, Long words, One hand, Email and web, Mixed review.
+
+THE TWO LISTS
+1. Category is the first list. Basic is the first entry.
+2. Select exercise is the second list. It changes when you change the
+   category. Every category has fifty exercises.
+3. The Say letters tick box sits beside the lists. Tab to it and press Space
+   to turn it on or off.
+
+THE TWENTY-SIX CATEGORIES
+Basic, Capitals, Common words, Lines, Sentence, Paragraph, Punctuation,
+Story, Numbers, Symbols, Names, Long words, One hand, Email and web,
+Mixed review, Short words, Letter drills, Word endings, Everyday words,
+Work words, Long sentences, Long paragraphs, Punctuation runs, Capital runs,
+Dialogue, Long story.
+
+HOW TO PRACTISE
+1. Choose a category with the arrow keys.
+2. Press Tab to the Select exercise list and choose an exercise.
+3. Press Start. The cursor moves into the typing box by itself.
+4. Listen to the text and type it. The text is spoken by a separate Windows
+   voice, not by NVDA's own voice.
+5. A correct key gives a very soft tick. A wrong key gives a beep.
+6. Press Control+R to hear the text again.
+7. Backspace moves back one character.
+
+HOW TO LEAVE
+- Escape does not close the window. It asks "Do you want to close the typing
+  practice?" and only Yes closes it.
+- The Close button closes straight away.
+
+IF SOMETHING IS WRONG
+- If you hear "No separate voice is available on this computer", neither a
+  Windows voice nor NVDA's own eSpeak NG could be used, so NVDA reads the
+  practice text with its own voice. The rest still works.
+- If a chime does not play, the rest still works. Tell me and I will check
+  the sound.
+- The add-on needs no internet, no account and no server.
+
+WHAT IS NOT TESTED YET
+I cannot run NVDA on Windows here. The spoken introduction is long; tell me if
+it should be shorter or should only come the first time. Whether the chime is loud enough, how the
+black window really looks, how the buttons look in black, and the Windows
+voice are all untested on a real machine. The lesson content, the scoring out
+of 100, the greeting, the cascading lists and the keystroke handling were
+tested without NVDA.
